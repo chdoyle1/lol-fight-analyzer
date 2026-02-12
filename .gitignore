@@ -1,0 +1,39 @@
+# Data files
+*.jsonl
+*.csv
+*.parquet
+*.json
+*.xlsx
+!package.json
+lck_livestats/
+derived/
+outputs/
+
+# Model outputs
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images (generated)
+*.png
+*.gif
+*.mp4
